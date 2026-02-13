@@ -1,6 +1,28 @@
-# AI Product Manager -- The Complete Roadmap (0 to 1)
+# AI Product Manager Roadmap 2025 -- The Complete Guide (Zero to One)
 
-> **Your one-stop, structured guide to becoming an AI Product Manager -- from fundamentals to cracking interviews.**
+<!-- SEO: Primary keywords in H1, description, and first paragraph -->
+<!-- AEO: Definition-first opening so AI answer engines can extract a clean snippet -->
+
+[![GitHub stars](https://img.shields.io/github/stars/bhuvan-ade/pm-resources?style=social)](https://github.com/bhuvan-ade/pm-resources)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-February%202026-blue.svg)](#changelog)
+
+> **The ultimate open-source roadmap to become an AI Product Manager in 2025-26 -- covering fundamentals, AI/ML literacy, interview preparation, books, podcasts, courses, and frameworks. From zero experience to offer in hand.**
+
+## What Is an AI Product Manager?
+
+An **AI Product Manager (AI PM)** is a product manager who specializes in building and shipping products powered by artificial intelligence and machine learning. Unlike traditional PMs who work with deterministic software, AI PMs manage **probabilistic systems** -- they must understand data strategy, model evaluation, prompt engineering, and responsible AI while retaining all core PM skills like user research, roadmapping, and stakeholder alignment.
+
+**This roadmap gives you a structured, 16-week path** from complete beginner to interview-ready AI PM, with every resource, framework, and practice question you need.
+
+### Who Is This Roadmap For?
+
+- Aspiring product managers who want to break into AI/ML product roles
+- Traditional PMs transitioning into AI product management
+- Engineers, designers, or data scientists pivoting to AI PM
+- MBA students and APM program candidates targeting AI-first companies
+- Anyone preparing for AI PM interviews at companies like Google, Meta, OpenAI, Anthropic, Microsoft, Amazon
 
 ---
 
@@ -166,21 +188,24 @@ graph LR
 
 ## Table of Contents
 
+- [What Is an AI Product Manager?](#what-is-an-ai-product-manager)
 - [Phase 1: Foundations (Weeks 1-3)](#phase-1-foundations-weeks-1-3)
 - [Phase 2: AI-Specific PM Skills (Weeks 4-8)](#phase-2-ai-specific-pm-skills-weeks-4-8)
 - [Phase 3: Problem Solving & Case Frameworks (Weeks 9-12)](#phase-3-problem-solving--case-frameworks-weeks-9-12)
 - [Phase 4: Interview Preparation (Weeks 12-16)](#phase-4-interview-preparation-weeks-12-16)
 - [Books -- The Essential Reading List](#books--the-essential-reading-list)
-- [RCA -- How to Solve Root Cause Analysis](#rca--how-to-solve-root-cause-analysis)
-- [Product Design Cases Approach](#product-design-cases-approach)
-- [Guesstimates & Market Sizing](#guesstimates--market-sizing)
-- [GTM Strategy & Pricing](#gtm-strategy--pricing)
-- [Podcasts](#podcasts)
-- [Newsletters & Communities](#newsletters--communities)
-- [YouTube Channels & Playlists](#youtube-channels--playlists)
-- [Free Courses & Certifications](#free-courses--certifications)
+- [How to Solve Root Cause Analysis (RCA)](#how-to-solve-root-cause-analysis-rca)
+- [How to Approach Product Design Cases](#how-to-approach-product-design-cases)
+- [How to Solve Guesstimates and Market Sizing](#how-to-solve-guesstimates-and-market-sizing)
+- [GTM Strategy & Pricing Frameworks](#gtm-strategy--pricing-frameworks)
+- [Best Podcasts for AI Product Managers](#best-podcasts-for-ai-product-managers)
+- [Best Newsletters & Communities for AI PMs](#best-newsletters--communities-for-ai-pms)
+- [Best YouTube Channels for PM Interview Prep](#best-youtube-channels-for-pm-interview-prep)
+- [Free AI Product Management Courses](#free-ai-product-management-courses)
 - [Tools Every AI PM Should Know](#tools-every-ai-pm-should-know)
-- [Interview Question Types for AI PMs](#interview-question-types-for-ai-pms)
+- [AI PM Interview Questions and Answers](#ai-pm-interview-questions-and-answers)
+- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
+- [Changelog](#changelog)
 
 ---
 
@@ -284,9 +309,9 @@ graph TD
 
 ---
 
-### RCA -- How to Solve Root Cause Analysis
+### How to Solve Root Cause Analysis (RCA)
 
-Root Cause Analysis is one of the most critical PM skills. When a metric drops, you need a **systematic** approach -- not guesswork.
+Root Cause Analysis (RCA) is a structured problem-solving methodology used by product managers to identify **why** a product metric changed unexpectedly. RCA is one of the most commonly asked question types in PM interviews at Google, Meta, Amazon, and other top tech companies. When a metric drops, you need a **systematic** approach -- not guesswork.
 
 #### The RCA Framework
 
@@ -367,9 +392,9 @@ graph TD
 
 ---
 
-### Product Design Cases Approach
+### How to Approach Product Design Cases
 
-Product design questions ask you to **design a product or feature** for a specific user problem.
+Product design questions are the most common PM interview question type. They ask you to **design a product or feature** for a specific user problem. Companies like Google, Meta, and Microsoft use these to evaluate your user empathy, creativity, structured thinking, and prioritization ability.
 
 #### The Design Framework
 
@@ -423,9 +448,9 @@ graph TD
 
 ---
 
-### Guesstimates & Market Sizing
+### How to Solve Guesstimates and Market Sizing
 
-Guesstimates test your ability to **break down ambiguous problems** into logical, quantifiable components.
+Guesstimates (also called Fermi estimation or market sizing questions) are interview questions that test your ability to **break down ambiguous problems** into logical, quantifiable components. They are commonly asked at consulting firms and top tech companies during PM interviews.
 
 #### The Guesstimate Framework
 
@@ -479,9 +504,11 @@ graph TD
 
 ---
 
-### GTM Strategy & Pricing
+### GTM Strategy & Pricing Frameworks
 
-#### GTM Resources
+Go-to-market (GTM) strategy and pricing questions test whether you can take a product from development to launch and monetize it effectively. These are especially important for AI PM roles where pricing models (per-seat, per-API-call, usage-based) are evolving rapidly.
+
+#### GTM & Pricing Resources
 
 | Resource | Link | Type |
 |----------|------|------|
@@ -585,9 +612,9 @@ Companies now evaluate AI PMs on **six core competencies**:
 
 ---
 
-## Podcasts
+## Best Podcasts for AI Product Managers
 
-> Listen during commutes, gym sessions, or walks. These are the best for AI PM learning.
+Podcasts are one of the best ways to learn product management passively. Listen during commutes, gym sessions, or walks. These are the most recommended podcasts for AI PMs in 2025-26:
 
 | Podcast | Host(s) | Why Listen | Link |
 |---------|---------|-----------|------|
@@ -600,7 +627,9 @@ Companies now evaluate AI PMs on **six core competencies**:
 
 ---
 
-## Newsletters & Communities
+## Best Newsletters & Communities for AI PMs
+
+Staying current is essential in AI product management. These newsletters deliver curated insights directly to your inbox, and these communities connect you with other PMs for networking and practice.
 
 ### Newsletters (Subscribe to All -- They're Free)
 
@@ -625,7 +654,9 @@ Companies now evaluate AI PMs on **six core competencies**:
 
 ---
 
-## YouTube Channels & Playlists
+## Best YouTube Channels for PM Interview Prep
+
+YouTube is the best free resource for PM interview preparation. These are hand-picked videos and channels covering product design, RCA, guesstimates, GTM, and AI PM mock interviews.
 
 ### Must-Watch Videos (Curated for This Roadmap)
 
@@ -652,7 +683,7 @@ Companies now evaluate AI PMs on **six core competencies**:
 
 ---
 
-## Free Courses & Certifications
+## Free AI Product Management Courses
 
 | Course | Provider | Duration | Link |
 |--------|----------|----------|------|
@@ -682,7 +713,9 @@ Companies now evaluate AI PMs on **six core competencies**:
 
 ---
 
-## Interview Question Types for AI PMs
+## AI PM Interview Questions and Answers
+
+These are the most commonly asked AI product manager interview questions, organized by category. Practice these to build confidence and structure in your answers.
 
 ### Sample Questions to Practice
 
