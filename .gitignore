@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jekyll build
+docs/_site/
+docs/.jekyll-cache/
+docs/.sass-cache/

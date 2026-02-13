@@ -832,11 +832,116 @@ each -> Multiply -> Sanity check -> State assumptions
 
 ---
 
-## Contributing
+## Frequently Asked Questions (FAQ)
 
-Found a broken link? Have a great resource to add? Open a PR or raise an issue.
+<!-- AEO: FAQ sections are heavily favored by AI answer engines and Google featured snippets -->
+
+<details>
+<summary><strong>What does an AI Product Manager do?</strong></summary>
+
+An AI Product Manager defines the vision, strategy, and roadmap for AI-powered products. They work at the intersection of product management, machine learning, and user experience. Day-to-day, they write AI PRDs, define model evaluation criteria, collaborate with ML engineers and data scientists, manage data strategy, and ensure AI features deliver user value while being safe and ethical.
+
+</details>
+
+<details>
+<summary><strong>How long does it take to become an AI Product Manager?</strong></summary>
+
+With dedicated study, you can go from zero to interview-ready in **12-16 weeks**. This assumes ~15-20 hours per week of focused learning. If you already have traditional PM experience, you can fast-track the AI-specific skills in 4-8 weeks. The roadmap above provides a detailed week-by-week plan.
+
+</details>
+
+<details>
+<summary><strong>Do I need to know how to code to be an AI PM?</strong></summary>
+
+You don't need to be a software engineer, but you **must** understand AI/ML concepts at a conversational level. You should know what LLMs, RAG, fine-tuning, embeddings, and prompt engineering are. Increasingly, companies expect AI PMs to prototype with AI tools (like building a quick demo with an LLM API). You don't need to train models, but you need to evaluate them.
+
+</details>
+
+<details>
+<summary><strong>What is the salary range for AI Product Managers?</strong></summary>
+
+In the US (2025-26): Entry-level AI PM roles pay **$180K-$250K** total compensation. Senior AI PM roles at top companies (Google, Meta, OpenAI, Anthropic) range from **$300K-$450K+** total compensation. AI PM roles typically pay 15-30% more than equivalent traditional PM roles due to the specialized skill set.
+
+</details>
+
+<details>
+<summary><strong>What are the best books for PM interview preparation?</strong></summary>
+
+The three must-read books are: (1) **Cracking the PM Interview** by Gayle Laakmann McDowell -- focus on chapters 13, 14, 15, and 16; (2) **Decode & Conquer** by Lewis Lin -- focus on chapters 1, 2, 3, 4, 5, 8, and 10; (3) **Preparing for Product Interviews** by Advaith Sridhar. For guesstimates specifically, also read the relevant chapters in **Case Interviews Cracked**.
+
+</details>
+
+<details>
+<summary><strong>How is an AI PM interview different from a regular PM interview?</strong></summary>
+
+AI PM interviews include all traditional PM rounds (product sense, analytical, behavioral, execution) **plus** AI-specific rounds. These test your understanding of: when to use AI vs. rules-based systems, how to handle hallucinations, data strategy for ML, AI evaluation frameworks, responsible AI, and AI pricing/GTM. Companies like OpenAI and Anthropic also test AI safety and ethics deeply.
+
+</details>
+
+<details>
+<summary><strong>What is Root Cause Analysis (RCA) in product management?</strong></summary>
+
+Root Cause Analysis (RCA) is a structured methodology where product managers systematically investigate why a product metric changed unexpectedly. The process involves: clarifying the metric and scope, checking internal factors (bugs, deployments, campaigns), checking external factors (competitors, seasonality), segmenting data, analyzing the user funnel, applying the 5 Whys technique, and proposing a fix with prevention measures. It's one of the most commonly asked PM interview question types.
+
+</details>
+
+<details>
+<summary><strong>What are the best free courses for AI product management?</strong></summary>
+
+The top free courses are: (1) **AI for Everyone** by Andrew Ng on DeepLearning.AI (~6 hours); (2) **ML Foundations for Product Managers** from Duke University on Coursera (free to audit, ~20 hours); (3) **The Complete AI PM Learning Path** by Aakash Gupta (free on Medium, featuring 20 expert-led courses). For paid options, the **Udacity AI Product Manager Nanodegree** is the most comprehensive.
+
+</details>
+
+<details>
+<summary><strong>What tools should an AI Product Manager know?</strong></summary>
+
+AI PMs should be familiar with: **AI prototyping** tools (ChatGPT, Claude, Gemini, Cursor), **analytics** (Amplitude, Mixpanel, PostHog), **roadmapping** (Linear, Productboard, Jira), **design** (Figma), **experimentation** (Statsig, LaunchDarkly), **AI evaluation** (LangSmith, Braintrust), and **documentation** (Notion, Confluence). Increasingly, AI PMs also use AI coding assistants to build quick prototypes.
+
+</details>
+
+<details>
+<summary><strong>How do I transition from traditional PM to AI PM?</strong></summary>
+
+The transition involves: (1) Learning AI/ML fundamentals (take the free courses listed above); (2) Building AI side projects to demonstrate hands-on experience; (3) Writing AI PRDs and evaluation frameworks; (4) Networking in AI PM communities; (5) Applying the AI PM Trinity framework (Data Strategy + Model Management + User Experience) to your current work. The **AI PM Transition Guide (2025 Edition)** by Aakash Gupta is the best single resource for this.
+
+</details>
 
 ---
+
+## Changelog
+
+| Date | Update |
+|------|--------|
+| **Feb 2026** | Initial release -- complete roadmap with 4 phases, 7 Mermaid diagrams, curated resources |
+| | Added FAQ section for AEO optimization |
+| | Added structured interview question bank (25 questions across 5 categories) |
+
+---
+
+## Contributing
+
+Found a broken link? Have a great resource to add? Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+- Open a **Pull Request** to add resources, fix links, or improve content
+- Open an **Issue** to report broken links or suggest new sections
+- Star the repo if you find it helpful -- it helps others discover this roadmap
+
+---
+
+## License
+
+This roadmap is released under the [MIT License](LICENSE). You are free to use, share, modify, and distribute this content. Attribution is appreciated.
+
+---
+
+<!-- SEO: Keyword-rich closing section for search indexing -->
+<!-- AEO: Clear summary paragraph for AI answer engine extraction -->
+
+### About This Repository
+
+This is a **free, open-source AI Product Manager roadmap** maintained by the community. It covers everything you need to become an AI PM: product management fundamentals, AI/ML literacy, prompt engineering, root cause analysis, product design frameworks, guesstimate techniques, GTM strategy, pricing, interview preparation, mock interview resources, recommended books, podcasts, newsletters, courses, and tools.
+
+**Keywords:** AI Product Manager, AI PM Roadmap, Product Manager Interview Prep, AI PM Interview Questions, Root Cause Analysis Framework, Product Design Case Interview, Guesstimate Framework, AI Product Management Course, LLM Product Manager, Machine Learning PM, Product Sense Interview, Cracking the PM Interview, Decode and Conquer, PM Interview Preparation 2025 2026
 
 > **Remember:** The best PMs are not just frameworks machines -- they are deeply curious, user-obsessed, and bias-to-action builders. Learn the frameworks, then transcend them.
 

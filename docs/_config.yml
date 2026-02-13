@@ -1,0 +1,24 @@
+# GitHub Pages Configuration
+# Enable GitHub Pages from /docs folder in repo settings
+
+title: "AI Product Manager Roadmap 2025 - Complete Guide"
+description: "The ultimate free roadmap to become an AI Product Manager. 16-week structured guide with AI/ML fundamentals, interview prep, RCA frameworks, books, podcasts, courses, and 25+ practice questions."
+url: "https://bhuvan-ade.github.io"
+baseurl: "/pm-resources"
+
+# SEO
+lang: en
+encoding: UTF-8
+
+# Sitemap generation
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Exclude unnecessary files
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - .git
+  - .gitignore
