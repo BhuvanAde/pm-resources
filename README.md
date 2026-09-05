@@ -612,6 +612,7 @@ Companies now evaluate AI PMs on **six core competencies**:
 | **AI Product Management** (Angus Allan) | News at the intersection of AI and PM | [Substack](https://angusallan.substack.com/) |
 | **The Product Compass** | Frameworks, templates, and practical PM advice | [Substack](https://productcompass.pm/) |
 | **Aakash Gupta's Newsletter** | AI PM transition guides, career advice, deep dives | [aakashg.com](https://www.aakashg.com/) |
+| **AI Weekly** | AI industry signals from experts, companies, research, funding, and policy | [aiweekly.co](https://aiweekly.co/) |
 
 ### Communities
 
